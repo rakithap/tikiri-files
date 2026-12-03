@@ -21,7 +21,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA = 1
 KINDS = {"house", "partner"}
-PLACEMENTS = {"afterWordOfTheDay", "afterToyBox", "afterScanner", "end"}
+PLACEMENTS = {"afterFlashcards", "afterWordOfTheDay", "afterToyBox", "afterScanner", "end"}
 MODES = {"little", "big"}
 PLATFORMS = {"ios", "android"}
 TONES = {"sage", "sky", "lilac", "peach", "coral", "marigold", "butter", "rose", "peri",

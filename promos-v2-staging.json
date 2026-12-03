@@ -12,7 +12,7 @@
       "button": "See the cards",
       "art": "promo_cards",
       "tone": "peach",
-      "placement": "afterScanner",
+      "placement": "afterFlashcards",
       "modes": ["little", "big"],
       "platforms": ["ios", "android"],
       "start": "2026-12-03",
