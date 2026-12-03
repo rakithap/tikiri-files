@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "slots": [
+    {
+      "id": "cards-launch-2026",
+      "kind": "house",
+      "enabled": false,
+      "title": "Cards you can hold",
+      "subtitle": "the Tikiri Alphabet pack",
+      "tag": "see the cards",
+      "button": "See the cards",
+      "art": "promo_cards",
+      "tone": "peach",
+      "placement": "afterScanner",
+      "modes": ["little", "big"],
+      "platforms": ["ios", "android"],
+      "start": "2026-12-03",
+      "end": "2027-06-30",
+      "links": {
+        "ios": "https://www.tikiri.app/cards",
+        "android": "https://www.tikiri.app/cards"
+      },
+      "sheet": {
+        "headline": "Cards you can hold",
+        "photo": "promo_cards_header",
+        "intro": "The Tikiri Alphabet pack",
+        "body": [
+          "Thirty-seven letters on thick cards, with the same pictures as the app.",
+          "Every card has a row of dots. Point the app's card scanner at it and the card opens on screen."
+        ]
+      }
+    },
+    {
+      "id": "a-is-for-amma-test-1",
+      "kind": "partner",
+      "enabled": false,
+      "title": "Ready for Class?",
+      "subtitle": "Sinhala lessons with Ms. Name",
+      "tag": "explore classes",
+      "button": "Visit A is for Amma",
+      "art": "promo_a_is_for_amma",
+      "tone": "teal",
+      "placement": "afterToyBox",
+      "modes": ["big"],
+      "platforms": ["ios", "android"],
+      "start": "2026-12-03",
+      "end": "2027-03-31",
+      "links": {
+        "ios": "https://www.tikiri.app/friends/a-is-for-amma",
+        "android": "https://www.tikiri.app/friends/a-is-for-amma"
+      },
+      "sheet": {
+        "headline": "Ready for Class?",
+        "photo": "promo_a_is_for_amma_header",
+        "intro": "Meet Ms. Name, Sinhala teacher and creator of A is for Amma",
+        "body": [
+          "Tikiri is a great place to start. A teacher is how it sticks.",
+          "Ms. Name teaches Sinhala to kids growing up far from Sri Lanka, with classes and hands-on learning that go well beyond what an app can do. Real conversation, real practice, and someone who knows your child's name.",
+          "If your little one is enjoying Tikiri and ready for more, she is who we would send you to."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name: Check the promo files
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live file
+        run: python3 tools/check_promos.py promos-v2.json
+      - name: Staging file
+        run: python3 tools/check_promos.py promos-v2-staging.json
