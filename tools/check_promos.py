@@ -26,7 +26,7 @@ MODES = {"little", "big"}
 PLATFORMS = {"ios", "android"}
 TONES = {"sage", "sky", "lilac", "peach", "coral", "marigold", "butter", "rose", "peri",
          "mint", "teal", "slate", "olive"}
-KNOWN = {"id", "kind", "enabled", "title", "subtitle", "tag", "button", "art", "tone",
+KNOWN = {"id", "kind", "enabled", "title", "subtitle", "tag", "button", "art", "tone", "words",
          "placement", "modes", "platforms", "start", "end", "minAppVersion", "links", "sheet"}
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 VERSION = re.compile(r"^\d+(\.\d+){0,2}$")
@@ -85,11 +85,13 @@ def main():
             E("%s: kind %r is not house or partner (dropped)" % (where, s.get("kind")))
         for key in sorted(set(s) - KNOWN):
             W("%s: unknown field %r is ignored" % (where, key))
-        for key in ("tag", "button", "art", "tone", "minAppVersion", "start", "end"):
+        for key in ("tag", "button", "art", "tone", "words", "minAppVersion", "start", "end"):
             if key in s and not isinstance(s[key], str):
                 W("%s: %s is not a string, the apps read it as missing" % (where, key))
         if "tone" in s and s["tone"] not in TONES:
             W("%s: tone %r is not a hub tone, the apps use peach" % (where, s["tone"]))
+        if "words" in s and s["words"] not in ("light", "dark"):
+            W("%s: words %r is not light or dark, the apps use the tone's ink" % (where, s["words"]))
         if "placement" in s and s["placement"] not in PLACEMENTS:
             W("%s: placement %r is unknown, the apps put it at the end" % (where, s["placement"]))
         for key, allowed in (("modes", MODES), ("platforms", PLATFORMS)):
