@@ -25,7 +25,7 @@ PLACEMENTS = {"afterFlashcards", "afterWordOfTheDay", "afterToyBox", "afterScann
 MODES = {"little", "big"}
 PLATFORMS = {"ios", "android"}
 TONES = {"sage", "sky", "lilac", "peach", "coral", "marigold", "butter", "rose", "peri",
-         "mint", "teal", "slate", "olive"}
+         "mint", "teal", "slate", "olive", "sand"}
 KNOWN = {"id", "kind", "enabled", "title", "subtitle", "tag", "button", "art", "tone", "words",
          "placement", "modes", "platforms", "start", "end", "minAppVersion", "links", "sheet"}
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
